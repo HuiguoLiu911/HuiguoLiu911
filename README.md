@@ -11,8 +11,8 @@ I'm looking for **data analyst, business analyst and applied AI** roles in the U
 | Project | What it does |
 |---|---|
 | [Creator recommendation](https://huiguoliu911.github.io/projects/llm-creator-recommendation.html) | Ranks creators with embeddings and a Claude classifier, and measures what keyword search misses |
-| [Sponsor Intake Copilot](https://huiguoliu911.github.io/projects/sponsor-intake-copilot.html) | Turns messy meeting notes into a project plan, with rules that flag promises nobody made |
-| [Resume–JD Copilot](https://huiguoliu911.github.io/projects/resume-jd-copilot.html) | Suggests résumé edits using only evidence already in the résumé (RAG, LangChain, FAISS) |
+| [Sponsor Intake Copilot](https://huiguoliu911.github.io/projects/sponsor-intake-copilot.html) | Turns messy meeting notes into a project plan, with rules that flag promises nobody made ([code](https://github.com/HuiguoLiu911/sponsor-intake-copilot)) |
+| [Resume–JD Copilot](https://huiguoliu911.github.io/projects/resume-jd-copilot.html) | Suggests résumé edits using only evidence already in the résumé (RAG, LangChain, FAISS) ([code](https://github.com/HuiguoLiu911/resume-jd-copilot)) |
 | [SnapCal](https://huiguoliu911.github.io/projects/snapcal-calorie-tracker.html) | Estimates calories from a meal photo, in the browser |
 
 ### Data analysis
