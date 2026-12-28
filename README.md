@@ -20,7 +20,7 @@ I'm looking for **data analyst, business analyst and applied AI** roles in the U
 | Project | What I did |
 |---|---|
 | [Santander (Kaggle)](https://huiguoliu911.github.io/projects/santander-customer-satisfaction.html) | XGBoost ensemble with my team, top 5% of 5,236 teams |
-| [NYC taxi driver nudges](https://huiguoliu911.github.io/projects/driver-nudge-system.html) | Wrote the LLM stage of a PySpark pipeline over 9.4M trips |
+| [NYC taxi driver nudges](https://huiguoliu911.github.io/projects/driver-nudge-system.html) | Wrote the LLM stage of a PySpark pipeline over 9.4M trips ([team code](https://github.com/DRJohnson21/NYC-Driver-Nudge-System)) |
 | [Client projects](https://huiguoliu911.github.io/data-analysis.html) | Three Carlson Analytics Lab engagements. The pages cover my work, not client data |
 
 ### Just for fun
